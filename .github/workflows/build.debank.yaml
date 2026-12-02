@@ -48,5 +48,4 @@ jobs:
           context: .
           push: false
           tags: ${{ env.REGISTRY }}/${{ env.IMAGE }}:${{ matrix.arch }}-${{ env.REVISION }}
-          build-args: ACCESS_TOKEN=${{ github.token }}
           provenance: false
